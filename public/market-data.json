@@ -3,39 +3,39 @@
     "category": "usdkrw",
     "payload": {
       "price": 1353.95,
-      "change": -0.08268123431270419
+      "change": -0.7241990255425916
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   },
   {
     "category": "jpykrw",
     "payload": {
       "price": 835.2044907778668
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   },
   {
     "category": "eurkrw",
     "payload": {
       "price": 1448.0748663101604
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   },
   {
     "category": "kospi",
     "payload": {
-      "price": 5124.66,
-      "change": 1.686016401802497
+      "price": 5150.17,
+      "change": 2.192198329659175
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   },
   {
     "category": "kosdaq",
     "payload": {
-      "price": 737,
-      "change": 0.6115873969311443
+      "price": 743,
+      "change": 1.2027187163735975
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   },
   {
     "category": "nasdaq",
@@ -43,7 +43,7 @@
       "price": 23448.498,
       "change": 1.4804105593473802
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   },
   {
     "category": "dowjones",
@@ -51,54 +51,54 @@
       "price": 47916.42,
       "change": -1.2024429067456233
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   },
   {
     "category": "sp500",
     "payload": {
-      "price": 6893.46,
-      "change": -1.3045881069441525
+      "price": 6974.08,
+      "change": -0.15033115806533823
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   },
   {
     "category": "gold",
     "payload": {
-      "price": 3681.3,
-      "change": 1.1679674618005935
+      "price": 3703.8,
+      "change": 1.786303176871496
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   },
   {
     "category": "silver",
     "payload": {
-      "price": 42.705,
-      "change": 2.243344186937363
+      "price": 43.39,
+      "change": 3.8833556789886994
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   },
   {
     "category": "bitcoin",
     "payload": {
-      "price": 60046332,
-      "change": 0.14828391985016467
+      "price": 60781042,
+      "change": 1.5061162233001375
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   },
   {
     "category": "ethereum",
     "payload": {
-      "price": 1853442,
-      "change": -1.0599362662037173
+      "price": 1892557,
+      "change": 0.8043411825637251
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   },
   {
     "category": "kbrealestate",
     "payload": {
       "price": 23.4539888560336
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   },
   {
     "category": "bokrate",
@@ -106,7 +106,7 @@
       "price": 3,
       "change": 0
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   },
   {
     "category": "bonds",
@@ -114,7 +114,7 @@
       "price": 4.895,
       "change": 1.1572701688739515
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   },
   {
     "category": "bonds2y",
@@ -122,7 +122,7 @@
       "price": 4.275,
       "change": 0.07021769169819957
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   },
   {
     "category": "krbond3y",
@@ -130,7 +130,7 @@
       "price": 3.674,
       "change": -0.01100000000000012
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   },
   {
     "category": "krbond10y",
@@ -138,7 +138,7 @@
       "price": 3.841,
       "change": 0.009000000000000341
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   },
   {
     "category": "cpi",
@@ -146,7 +146,7 @@
       "price": 120.43,
       "change": 0.38000000000000966
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   },
   {
     "category": "ccsi",
@@ -154,6 +154,6 @@
       "price": 106.6,
       "change": 2.0999999999999943
     },
-    "updated_at": "2026-12-17T00:56:56.676Z"
+    "updated_at": "2026-12-17T06:47:47.509Z"
   }
 ]
